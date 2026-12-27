@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hapsv"
+dynamic = ["version"]
+description = "Refine long-read haplotype tags with SNVs and methylation, then call germline insertions and deletions"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license-files = ["NOTICE", "THIRD_PARTY_NOTICES.md", "src/hapsv/calling/_cutehap/LICENSE"]
+dependencies = ["numpy>=1.26,<2", "pysam>=0.23.3,<0.24"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+
+[project.scripts]
+hapsv = "hapsv.cli:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "hapsv.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["hapsv", "hapsv.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"hapsv.calling._cutehap" = ["LICENSE"]

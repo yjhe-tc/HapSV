@@ -1,0 +1,5 @@
+include README.md README.zh-CN.md THIRD_PARTY_NOTICES.md CHANGELOG.md
+include src/hapsv/calling/_cutehap/LICENSE
+include examples/make_demo.py
+recursive-include tests test_*.py
+include scripts/compare_runs.py
