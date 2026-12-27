@@ -8,7 +8,8 @@ dynamic = ["version"]
 description = "Refine long-read haplotype tags with SNVs and methylation, then call germline insertions and deletions"
 readme = "README.md"
 requires-python = ">=3.10,<3.13"
-license-files = ["NOTICE", "THIRD_PARTY_NOTICES.md", "src/hapsv/calling/_cutehap/LICENSE"]
+license = "LicenseRef-HapSV-Noncommercial-Research AND MIT"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md", "src/hapsv/calling/_cutehap/LICENSE"]
 dependencies = ["numpy>=1.26,<2", "pysam>=0.23.3,<0.24"]
 classifiers = [
     "Programming Language :: Python :: 3",

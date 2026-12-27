@@ -1,11 +1,19 @@
 HapSV 1.0.1
-Private evaluation copy
 
-No public license is granted for original HapSV material in this distribution.
-All rights in that material are reserved by the respective rights holders.
-Commercial use of original HapSV material requires prior written permission
-from the applicable rights holders. This notice grants no patent rights.
+Original HapSV code and documentation are available for noncommercial
+research under the HapSV Noncommercial Research License 1.0 in LICENSE.
+You may use, modify and share them for that purpose under its terms.
+Commercial use requires prior written permission from the applicable
+copyright holders.
 
-Third-party materials remain subject to their own licenses. This notice
-does not limit any rights granted independently under those licenses.
-See THIRD_PARTY_NOTICES.md and src/hapsv/calling/_cutehap/LICENSE.
+This grant also applies to original HapSV materials in the existing
+v1.0.1 tag and its source archives. For these materials, it supersedes
+the prior private evaluation notice where the two are inconsistent.
+See https://github.com/yjhe-tc/HapSV/blob/main/LICENSE
+
+For permission inquiries, use the repository's Issues page to request
+a contact for licensing. Do not post confidential information there.
+https://github.com/yjhe-tc/HapSV/issues
+
+The upstream cuteHap code retains its MIT license. See
+THIRD_PARTY_NOTICES.md and src/hapsv/calling/_cutehap/LICENSE.

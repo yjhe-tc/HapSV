@@ -1,3 +1,4 @@
+include LICENSE NOTICE
 include README.md README.zh-CN.md THIRD_PARTY_NOTICES.md CHANGELOG.md
 include src/hapsv/calling/_cutehap/LICENSE
 include examples/make_demo.py

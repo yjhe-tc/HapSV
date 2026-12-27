@@ -1,6 +1,6 @@
 # HapSV
 
-Private evaluation copy. No public license is granted for original HapSV material. See [NOTICE](NOTICE).
+[Noncommercial research license](LICENSE) · [Permission inquiries](NOTICE)
 
 **HapSV 1.0.1** refines haplotype tags on individual long reads and calls germline insertions and deletions in one sample. It uses SNVs and optional CpG methylation to assign reads within a local phase set. The caller uses those assignments to check whether a candidate homozygous insertion represents two distinct insertion sequences.
 
@@ -8,7 +8,7 @@ Private evaluation copy. No public license is granted for original HapSV materia
 
 ## Installation
 
-Use Linux, Python 3.10–3.12, NumPy 1.26 and pysam 0.23.3. The reference environment uses Python 3.10.19 and NumPy 1.26.4. From the repository root, run
+Use Linux, Python 3.10–3.12, NumPy 1.26 and pysam 0.23.3. The reference environment uses Python 3.10.19 and NumPy 1.26.4. Download the source with the current license from the [v1.0.1 release notes](https://github.com/yjhe-tc/HapSV/releases/tag/v1.0.1). Extract it and run the following commands from the project root.
 
 ```bash
 python3 -m venv .venv
@@ -19,7 +19,7 @@ hapsv phasing -h
 hapsv call -h
 ```
 
-The same commands are available through `python -m hapsv`. For offline installation with compatible NumPy and pysam already present, install the supplied wheel with `python -m pip install --no-index --no-deps /path/to/hapsv-1.0.1-py3-none-any.whl`. The wheel contains the HapSV code. It does not bundle NumPy or pysam.
+The same commands are available through `python -m hapsv`. If you already have a local wheel and compatible versions of NumPy and pysam, install offline with `python -m pip install --no-index --no-deps /path/to/hapsv-1.0.1-py3-none-any.whl`. The wheel contains the HapSV code. It does not bundle NumPy or pysam.
 
 ## Try the complete workflow
 
@@ -91,6 +91,8 @@ Only the first command needs no historical output. The optional comparisons requ
 
 Keep sequencing files, sample identifiers, paths, logs, manifests and support tables out of public repositories. Do not use Python optimization flags. Include the software version, Git commit, options, reference and upstream tagging procedure when reporting results.
 
-## Attribution
+## License and attribution
+
+You may use, modify and share the original HapSV code for noncommercial research under the [HapSV Noncommercial Research License](LICENSE). Commercial use requires prior written permission from the applicable copyright holders. See [NOTICE](NOTICE) for contact information.
 
 The candidate engine derives from [cuteHap](https://github.com/Meltpinkg/cuteHap). Its original [MIT notice](src/hapsv/calling/_cutehap/LICENSE) is included. See [third-party notices](THIRD_PARTY_NOTICES.md) for the upstream revision and changes.

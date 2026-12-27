@@ -1,0 +1,57 @@
+HapSV Noncommercial Research License 1.0
+
+Copyright (c) 2026 the respective copyright holders of the original HapSV
+code and documentation.
+
+1. Scope
+
+This license covers the original HapSV code and accompanying documentation
+distributed with this license (the "Materials"). It also expressly covers
+the original HapSV code and documentation in the v1.0.1 tag of
+https://github.com/yjhe-tc/HapSV and its corresponding source archives.
+For those Materials, this public grant supersedes the prior private
+evaluation notice to the extent of any inconsistency. It does not revoke
+any independently granted rights.
+
+Third-party materials are excluded. Their licenses continue to apply,
+including the MIT license for the upstream cuteHap code. Nothing here
+limits rights granted under those licenses, applicable law, or the terms
+of the hosting platform.
+
+2. Noncommercial research
+
+The copyright holders grant you a worldwide, non-exclusive, royalty-free
+license to use, run, reproduce, study, modify and share the Materials,
+including modified versions in source or binary form, solely for
+noncommercial research. This includes peer review, academic evaluation,
+benchmarking and reproducing published results.
+
+Noncommercial research means research that is not primarily intended for
+commercial advantage or monetary compensation. Normal academic salaries,
+research grants and publication of research findings do not by themselves
+make research commercial. This license does not restrict publication or
+sharing of research results that do not contain the Materials.
+
+3. Sharing copies
+
+When you distribute original or modified copies, include this license,
+the NOTICE file and all applicable copyright and third-party notices.
+Identify changes you have made. Keep the original HapSV portions under
+these terms. Do not imply endorsement by the authors or rights holders.
+
+4. Commercial use
+
+Commercial use requires prior written permission from the applicable
+copyright holders. Examples include incorporating the Materials into a
+commercial product, providing a paid analysis service using the Materials,
+and using them primarily to develop a commercial product or service. The
+nature of the use matters, regardless of the type of organization.
+Rights not expressly granted are reserved.
+
+5. Disclaimer
+
+The Materials are provided "as is", without warranties of any kind,
+including warranties of merchantability, fitness for a particular purpose
+and noninfringement. To the extent permitted by applicable law, the
+copyright holders and contributors are not liable for claims or damages
+arising from the use of the Materials.

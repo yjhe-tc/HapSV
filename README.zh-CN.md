@@ -1,10 +1,10 @@
 # HapSV 1.0.1 使用说明
 
-本包用于内部复核。HapSV 自编代码尚未授予公开许可，商用须事先取得相应权利人的书面许可。上游 cuteHap 自带的 MIT 许可继续有效。详见 [NOTICE](NOTICE) 与[第三方说明](THIRD_PARTY_NOTICES.md)。
+[非商业科研许可](LICENSE) · [许可咨询](NOTICE)
 
 ## 安装
 
-推荐 Linux、Python 3.10–3.12、NumPy 1.26.4 和 pysam 0.23.3。在项目根目录中执行以下命令。已有配套离线 wheel 时，按外层部署指南安装。
+推荐 Linux、Python 3.10–3.12、NumPy 1.26.4 和 pysam 0.23.3。请从 [v1.0.1 发布说明](https://github.com/yjhe-tc/HapSV/releases/tag/v1.0.1)下载附有现行许可的源码包，解压后在项目根目录执行以下命令。
 
 ```bash
 python3 -m venv .venv
@@ -77,3 +77,9 @@ python scripts/compare_runs.py call old_calls calls
 ```
 
 第一条命令独立运行合成测试。后两条仅用于已保留旧输出及配套统计文件的情况。输入、样本、区间与参数应一致。允许程序版本等头部字段变化，核对读段记录与标签、区块、连接、统计或 VCF 记录及支持名单。复核结果不代表生物学准确率。不要将数据、支持名单、运行日志、含路径的 JSON 或工作目录提交给代码仓库。
+
+## 许可与致谢
+
+HapSV 自编代码可按[非商业科研许可](LICENSE)用于非商业科研，允许修改和分享。商业使用须事先取得相应著作权人的书面许可。许可咨询方式见 [NOTICE](NOTICE)。
+
+候选检测引擎改编自 [cuteHap](https://github.com/Meltpinkg/cuteHap)。上游代码沿用 [MIT 许可](src/hapsv/calling/_cutehap/LICENSE)，详见[第三方声明](THIRD_PARTY_NOTICES.md)。
